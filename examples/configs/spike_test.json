@@ -1,0 +1,24 @@
+{
+  "name": "Spike Test",
+  "description": "Quick ramp-up to test sudden load spikes",
+  "config": {
+    "duration": "2m",
+    "requestsPerSecond": 300,
+    "rampUpSpeed": 100,
+    "rampUpInterval": "5s",
+    "metricInterval": "1s",
+    "targetURL": "https://api.example.com/endpoint"
+  },
+  "use_cases": [
+    "Testing system behavior under sudden traffic spikes",
+    "Validating auto-scaling capabilities",
+    "Circuit breaker and rate limiting testing",
+    "Peak traffic simulation"
+  ],
+  "notes": [
+    "Rapidly increases load to simulate traffic spikes",
+    "Reaches 300 RPS within 15 seconds",
+    "Short duration to focus on spike handling",
+    "Frequent metric updates to capture rapid changes"
+  ]
+}
