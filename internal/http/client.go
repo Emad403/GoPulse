@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"golang-load-tester/internal/errors"
-	"golang-load-tester/internal/logging"
+	"gopulse/internal/errors"
+	"gopulse/internal/logging"
 )
 
 // ClientConfig holds HTTP client configuration

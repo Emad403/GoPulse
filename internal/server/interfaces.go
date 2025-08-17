@@ -1,8 +1,8 @@
 package server
 
 import (
-	"golang-load-tester/internal"
-	"golang-load-tester/internal/errors"
+	"gopulse/internal"
+	"gopulse/internal/errors"
 
 	"github.com/gorilla/websocket"
 )

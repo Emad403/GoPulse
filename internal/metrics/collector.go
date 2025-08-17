@@ -4,7 +4,7 @@ import (
 	"sync"
 	"time"
 
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 // Collector implements the MetricsCollector interface with thread-safe operations

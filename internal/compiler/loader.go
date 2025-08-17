@@ -5,7 +5,7 @@ import (
 	"plugin"
 	"sync"
 
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 // PluginLoader handles loading and managing compiled plugins

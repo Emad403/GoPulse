@@ -1,7 +1,7 @@
 package compiler
 
 import (
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 // FunctionCompiler defines the interface for compiling and loading request functions

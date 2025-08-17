@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 // ExampleUsage demonstrates how to use the validation functions

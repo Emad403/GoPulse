@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"golang-load-tester/internal/errors"
+	"gopulse/internal/errors"
 )
 
 func TestLoadTestClient_Do_Success(t *testing.T) {

@@ -2,7 +2,7 @@ package test
 
 import (
 	"encoding/json"
-	"golang-load-tester/internal"
+	"gopulse/internal"
 	"net/http"
 	"net/http/httptest"
 	"time"

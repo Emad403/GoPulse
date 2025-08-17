@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"golang-load-tester/internal/errors"
+	"gopulse/internal/errors"
 )
 
 // LogLevel represents the severity level of a log entry

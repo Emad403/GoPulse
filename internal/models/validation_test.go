@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 func TestValidateTestConfig(t *testing.T) {

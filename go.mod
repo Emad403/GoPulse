@@ -1,4 +1,4 @@
-module golang-load-tester
+module gopulse
 
 go 1.24.4
 

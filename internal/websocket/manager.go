@@ -3,7 +3,7 @@ package websocket
 import (
 	"encoding/json"
 	"fmt"
-	"golang-load-tester/internal"
+	"gopulse/internal"
 	"log"
 	"sync"
 	"time"

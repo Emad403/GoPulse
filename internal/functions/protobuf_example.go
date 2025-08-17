@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"time"
 
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 // MediaType represents different media types

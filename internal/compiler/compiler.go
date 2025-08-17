@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 // Compiler implements the FunctionCompiler interface
@@ -102,7 +102,7 @@ func (c *Compiler) prepareSourceCode(sourceCode string) string {
 
 	// Add necessary imports if not present
 	requiredImports := []string{
-		`"golang-load-tester/internal"`,
+		`"gopulse/internal"`,
 	}
 
 	for _, imp := range requiredImports {
@@ -160,9 +160,9 @@ func (c *Compiler) createGoMod(pluginDir, pluginName string) error {
 
 go 1.24
 
-require golang-load-tester v0.0.0
+require gopulse v0.0.0
 
-replace golang-load-tester => ../../..
+replace gopulse => ../../..
 `, pluginName)
 
 	goModPath := filepath.Join(pluginDir, "go.mod")

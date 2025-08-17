@@ -52,7 +52,7 @@ func (tf *TestFunction) GetMetadata() FunctionMetadata {
 }`,
 			shouldHave: []string{
 				"package main",
-				`"golang-load-tester/internal"`,
+				`"gopulse/internal"`,
 				"NewRequestFunction",
 				"return &TestFunction{}",
 			},
@@ -68,7 +68,7 @@ func (tf *TestFunction) GenerateRequest() (*http.Request, error) {
 }`,
 			shouldHave: []string{
 				"package main",
-				`"golang-load-tester/internal"`,
+				`"gopulse/internal"`,
 				"NewRequestFunction",
 			},
 		},

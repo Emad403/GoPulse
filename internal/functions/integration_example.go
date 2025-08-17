@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 // ExampleIntegration demonstrates how to use the default and protobuf example functions

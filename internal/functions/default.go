@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"time"
 
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 // DefaultHTTPFunction implements a simple GET/POST request function

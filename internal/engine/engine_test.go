@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 // MockMetricsCollector implements the MetricsCollector interface for testing

@@ -7,7 +7,7 @@ import (
 	"runtime/debug"
 	"time"
 
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 // RequestFunctionWrapper wraps a RequestFunction with safety features

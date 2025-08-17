@@ -23,7 +23,7 @@ A powerful, web-based load testing application built in Go that provides real-ti
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd golang-load-tester
+cd gopulse
 ```
 
 2. Install dependencies:

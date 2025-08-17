@@ -3,7 +3,7 @@ package main
 import (
 	"flag"
 	"fmt"
-	"golang-load-tester/internal/server"
+	"gopulse/internal/server"
 	"log"
 	"os"
 	"os/signal"

@@ -2,9 +2,9 @@ package server
 
 import (
 	"fmt"
-	"golang-load-tester/internal"
-	"golang-load-tester/internal/errors"
-	"golang-load-tester/internal/logging"
+	"gopulse/internal"
+	"gopulse/internal/errors"
+	"gopulse/internal/logging"
 	"net/http"
 	"sync"
 	"time"
@@ -244,7 +244,7 @@ func (d *DefaultRequestFunction) GenerateRequest() (*http.Request, error) {
 		return nil, err
 	}
 
-	req.Header.Set("User-Agent", "golang-load-tester/1.0")
+	req.Header.Set("User-Agent", "gopulse/1.0")
 	return req, nil
 }
 

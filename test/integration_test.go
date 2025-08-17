@@ -3,8 +3,8 @@ package test
 import (
 	"bytes"
 	"encoding/json"
-	"golang-load-tester/internal"
-	"golang-load-tester/internal/server"
+	"gopulse/internal"
+	"gopulse/internal/server"
 	"io"
 	"mime/multipart"
 	"net/http"

@@ -6,10 +6,10 @@ import (
 	"sync"
 	"time"
 
-	"golang-load-tester/internal"
-	"golang-load-tester/internal/errors"
-	httpclient "golang-load-tester/internal/http"
-	"golang-load-tester/internal/logging"
+	"gopulse/internal"
+	"gopulse/internal/errors"
+	httpclient "gopulse/internal/http"
+	"gopulse/internal/logging"
 )
 
 // LoadTestEngine implements the LoadTestEngine interface

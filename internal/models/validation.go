@@ -6,7 +6,7 @@ import (
 	"net/url"
 	"time"
 
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 // ValidationError represents a validation error with field information

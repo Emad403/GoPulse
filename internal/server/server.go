@@ -3,10 +3,10 @@ package server
 import (
 	"context"
 	"fmt"
-	"golang-load-tester/internal"
-	"golang-load-tester/internal/errors"
-	"golang-load-tester/internal/logging"
-	"golang-load-tester/internal/websocket"
+	"gopulse/internal"
+	"gopulse/internal/errors"
+	"gopulse/internal/logging"
+	"gopulse/internal/websocket"
 	"net/http"
 	"os"
 	"strings"
@@ -162,7 +162,7 @@ func (s *Server) healthCheck(c *gin.Context) {
 	c.JSON(http.StatusOK, gin.H{
 		"status":    "healthy",
 		"timestamp": time.Now().UTC(),
-		"service":   "golang-load-tester",
+		"service":   "gopulse",
 	})
 }
 

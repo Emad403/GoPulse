@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 // Mock RequestFunction for testing

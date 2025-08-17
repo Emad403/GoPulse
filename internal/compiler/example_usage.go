@@ -12,7 +12,7 @@ func ExampleUsage() {
 import (
 	"net/http"
 	"strings"
-	"golang-load-tester/internal"
+	"gopulse/internal"
 )
 
 type TestFunction struct{}
